@@ -1,4 +1,4 @@
-# Aniket Bhoite — Professional Portfolio
+# Aniket Bhoite — Portfolio
 
 A responsive, dark-themed personal portfolio for Data Analytics, Data Science and AI/ML opportunities.
 
